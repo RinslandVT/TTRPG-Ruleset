@@ -173,6 +173,8 @@ Some abilities — namely those gained at the Master tier and beyond — are ext
 
 **Tier 2 Abilities** (gained at Master) and all Specialization Abilities cost 1 Resolve and carry the full Strain risk. They represent extraordinary feats that push beyond normal human limits. Whether that manifests as magic, superhuman skill, advanced technology, or something else depends on the setting. In low-power settings, the GM may rule that Tier 2 Abilities are simply peak human performance and waive the Strain cost.
 
+If a Tier 2 or Specialization Ability does not require a roll, it still costs 1 Resolve but does not trigger Backlash or Catastrophe unless the ability specifically says otherwise.
+
 ---
 
 ## Part Two: Character Creation & Advancement
@@ -676,7 +678,7 @@ Each skill has a set of template Abilities. **Tier 1 Abilities (Expert)** are en
 
 **Tier 2 (Master, Strain):**
 - **Cleave:** On a successful attack, deal damage to a second enemy in the same Zone. The second target takes half damage (rounded up).
-- **Deathstroke:** When attacking an opponent who is Prone, Disarmed, or Exposed, deal +2 bonus Wounds on top of normal damage. You know how to finish a vulnerable enemy.
+- **Deathstroke:** When attacking an opponent who is Prone, Disarmed, or Exposed, deal +2 bonus Wounds on top of normal damage, to a maximum of 4 Wounds. You know how to finish a vulnerable enemy.
 - **Steel Curtain:** During the Declare Intent phase, you may declare yourself as the target of all attacks aimed at allies in your Zone. Attackers must roll against you instead of their chosen targets. Roll separately against each attacker, following the normal focus-fire rule.
 
 #### Marksmanship (Might)
@@ -687,7 +689,7 @@ Each skill has a set of template Abilities. **Tier 1 Abilities (Expert)** are en
 - **Quick Draw:** Drawing a ranged weapon and firing it in the same round no longer requires your Minor Action for the draw — both happen as your Action.
 
 **Tier 2 (Master, Strain):**
-- **Killshot:** On a Critical Success with a ranged weapon, deal +2 bonus Wounds instead of the standard +1 from Lethal.
+- **Killshot:** On a Critical Success with a ranged weapon, deal +2 bonus Wounds instead of the standard +1 from Lethal, to a maximum of 4 Wounds.
 - **Pierce:** Your ranged attack ignores armor entirely. The shot finds the gap.
 - **Overwatch:** During the Declare Intent phase, declare a Zone instead of an attack target. If any enemy declares movement into or through that Zone this round, your attack targets them instead of being wasted. If no one enters the Zone, your action is lost.
 
@@ -1010,7 +1012,7 @@ Bosses may have a Resolve track (10 + Presence) so they can be targeted by socia
 ### The Strain
 
 - **Tier 1 Abilities (Expert):** No cost. Use freely.
-- **Tier 2 Abilities (Master) and Specialization Abilities:** 1 Resolve per use. Double 1s = Backlash (1 Wound, ability works). Triple 1s = Catastrophe (2 Wounds, ability fails).
+- **Tier 2 Abilities (Master) and Specialization Abilities:** 1 Resolve per use. Double 1s = Backlash (1 Wound, ability works). Triple 1s = Catastrophe (2 Wounds, ability fails). If no roll is required, no Backlash or Catastrophe is checked unless the ability says otherwise.
 
 ### Supply Die
 
@@ -1102,14 +1104,14 @@ Bosses may have a Resolve track (10 + Presence) so they can be targeted by socia
 | Marksmanship | T1 | Steady Aim | +1 to ranged attack if you didn't move this round |
 | Marksmanship | T1 | Suppressing Fire | Suppress a Zone: enemies lose Action or become Exposed |
 | Marksmanship | T1 | Quick Draw | Draw and fire in same Action (no Minor Action for draw) |
-| Marksmanship | T2 | Killshot | Critical Success deals +2 bonus Wounds instead of +1 |
+| Marksmanship | T2 | Killshot | Critical Success deals +2 bonus Wounds instead of +1, to a maximum of 4 Wounds |
 | Marksmanship | T2 | Pierce | Ranged attack ignores armor entirely |
 | Marksmanship | T2 | Overwatch | Declare a Zone; attack anyone who moves into it this round |
 | Swordsmanship | T1 | Riposte | Once/round, opponent who beats you takes 1 Wound unless they crit |
 | Swordsmanship | T1 | Bind | Disarm seizes the weapon, can't recover with Minor Action |
 | Swordsmanship | T1 | Precise Strike | Once/scene, ignore target's armor on one attack |
 | Swordsmanship | T2 | Cleave | Hit a second enemy in same Zone for half damage (rounded up) |
-| Swordsmanship | T2 | Deathstroke | +2 bonus Wounds vs. Prone, Disarmed, or Exposed targets |
+| Swordsmanship | T2 | Deathstroke | +2 bonus Wounds vs. Prone, Disarmed, or Exposed targets, to a maximum of 4 Wounds |
 | Swordsmanship | T2 | Steel Curtain | Declare during Intent: intercept attacks on allies; roll separately vs. each |
 | Tactics | T1 | Battle Plan | Start of combat: one ally gets +2 to first roll |
 | Tactics | T1 | Exploit Weakness | Once/scene during Intent: one ally gets +3 vs. a specific enemy |
