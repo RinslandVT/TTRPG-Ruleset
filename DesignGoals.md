@@ -210,14 +210,22 @@ Integrity belongs to Hazards.
 
 Hazard Integrity avoids overloading Resolve and makes environmental challenges feel structurally distinct.
 
-Preserve the current Hazard scale:
+Size Integrity from pacing, not from a fixed scale. The governing formula is:
 
 ```text
-Minor Hazard: DC 8, Integrity 6, expected 1–2 turns.
-Standard Hazard: DC 11, Integrity 12, expected 3–4 turns.
-Major Hazard: DC 14, Integrity 18, expected 4–5 turns.
-Epic Hazard: DC 17+, Integrity 24+, set-piece challenge.
+Integrity ≈ (damage per contributor per round) × (number of contributors) × (target rounds).
 ```
+
+The per-contributor term falls as the DC rises (a higher DC yields smaller, rarer Margins), so a tougher Hazard needs a *smaller* pool to run the same number of rounds. For a party of four engaging with relevant approaches (~+5/+4/+3/+2), the calibrated values are:
+
+```text
+Minor Hazard:    DC 8,   Integrity 12,            expected 1–2 rounds.
+Standard Hazard: DC 11,  Integrity 24,            expected 3–4 rounds.
+Major Hazard:    DC 14,  Integrity 14,            expected 4–5 rounds  (lower than Standard by design — higher DC throttles throughput).
+Epic Hazard:     DC 17+, phase-based (no flat pool), set-piece challenge.
+```
+
+Epic Hazards must not use a single flat pool: at DC 17+ a whole party deals under ~1 Integrity per round, so build them as 2–3 gated phases (~10–14 each) behind fictional unlocks. Dangerous/worsening Hazards can use even less Integrity, since their failures cost Wounds and stack penalties that extend the scene on their own. (These numbers supersede the earlier 6/12/18/24+ scale, which a throughput model showed did not produce its stated pacing.)
 
 Only distinct useful approaches should damage a Hazard in the same round.
 
