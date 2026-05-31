@@ -1,11 +1,14 @@
 # Ortocorda Engine
 *A setting agnostic 3D6 based tabletop roleplaying system*
 
-**Version 3.** Identical to V2 except for the **Influence Tracker** (Part Four), which is
-revised below. Solo simulation of V2's Tracker showed group arguments ending in about two
-rounds whenever two or more characters pushed the same side, and showed speaking *order*
-quietly deciding close three-way scenes — neither matching the intended pacing. V3 fixes both
-with three small changes, plus matching updates to two abilities:
+**Version 3.** Identical to V2 except for two group-resolution systems that solo simulation
+showed collapsing far faster than intended — the **Influence Tracker** (Part Four) and the
+**Hazard** rules (Part Five). Both broke the same way: many contributors each dealt their
+*full* Margin to one shared pool, so a serious obstacle or debate ended in one or two rounds.
+
+**Influence Tracker.** Group arguments ended in about two rounds whenever two or more
+characters pushed the same side, and speaking *order* quietly decided close three-way scenes.
+V3 fixes both with three small changes, plus matching updates to two abilities:
 
 - **Movement is halved.** A win moves *half* your Margin of Success (rounded up), not the full
   Margin — so the meter fills at a sustainable pace.
@@ -16,7 +19,23 @@ with three small changes, plus matching updates to two abilities:
 - **Victory threshold** is 16 for a two-faction debate, lowered by 2 per added faction (14 for three, 12 for four).
 - **Turn the Room** (Rhetoric) and **Broker** (Negotiation) are re-tuned to the new movement.
 
-Every other rule — Combat, the Social Duel, Exploration, Domains — is unchanged from V2.
+**Hazards.** A full party overcame a Standard Hazard in a single round. V3 fixes the pacing
+*without* benching anyone — exploration should engage the whole party each round, like combat:
+
+- **Integrity damage is halved.** A success deals *half* your Margin (rounded up), so a strong
+  party can't delete the pool in one round — but everyone still rolls, and the specialist still
+  leads (a bigger Margin deals more). **No cap on contributors.**
+- **Integrity is sized to last,** about 6 per contributing character for a routine obstacle,
+  scaling with party size. Dangerous/worsening Hazards need less (their difficulty extends the
+  scene on its own), so the higher tiers list lower Integrity than Standard — this is by design.
+
+Every other rule is mechanically unchanged from V2; two sections gain clarifying guidance with
+no new mechanics. **Combat:** the Focus Fire *Fast Variant* (already in the rules) is now
+**recommended as the default once three or more attackers gang up on one target** — it resolves
+swarm fights in the same number of rounds but stops a focused character from being deleted in a
+single round. **Domains:** a held status quo (a conflict that ends with neither Domain collapsed)
+is called out as a legitimate, intended outcome, not a failure to resolve. The Social Duel is
+untouched.
 
 ---
 
@@ -256,13 +275,13 @@ Skills grow through tiers. The numerical bonus caps at +2 (Trained), and advance
 Combat is simultaneous. Each round follows this sequence:
 
 1. **Declare Intent:** All combatants choose or state intent before dice are rolled. For maximum fairness, players and GM may write or lock intents secretly, then reveal simultaneously. **Open Table Variant:** The GM declares NPC intents first, then players declare PC intents. Defend and Disengage are declared here.
-2. **Pair Off:** The GM matches opposing intents. If two characters target each other, they make an opposed roll. If a character targets someone who is doing something else (attacking a different target, moving, using a power), the acting character rolls against the target's passive defense of DC 11 unless that target declared Defend. When multiple attackers target the same defender, the defender rolls separately against each attacker.
+2. **Pair Off:** The GM matches opposing intents. If two characters target each other, they make an opposed roll. If a character targets someone who is doing something else (attacking a different target, moving, using a power), the acting character rolls against the target's passive defense of DC 11 unless that target declared Defend. When multiple attackers target the same defender, resolve it with **Focus Fire** (see below).
 3. **Roll:** All participants roll simultaneously.
 4. **Resolve:** Apply all results at the same time. Damage, conditions, and movement all take effect together. A character who is Downed or killed this round still completes their declared action — their strike was already in motion. This is simultaneous combat; there are no "dead before they act" situations.
 
 **Asymmetric Intents:** When one character attacks and their target has declared a non-combat action (moving, using a power, aiding an ally), the attacker rolls against DC 11. The target doesn't get a combat roll — they were doing something else. If the attacker wins, they apply their tier of success. If the attacker loses (rolls below 11), they whiff.
 
-**Focus Fire:** When multiple attackers target the same defender, the defender rolls separately against each attacker. This is the default and fairest procedure. **Fast Variant:** If the table wants fewer rolls, the defender may roll once against all attackers. If using this variant, only the highest-damage successful hit deals full Wounds. Each additional successful hit deals 1 Wound maximum.
+**Focus Fire:** When multiple attackers target the same defender, use one of two procedures. **Per-Attacker (default for small fights):** the defender rolls a fresh defense against each attacker — the most granular procedure, fine when only one or two foes converge. **Fast Variant (recommended once three or more attackers gang up on one target):** the defender rolls *once* against all attackers; only the highest-damage successful hit deals full Wounds, and each additional successful hit deals 1 Wound maximum. The Fast Variant is not merely less rolling — against a crowd it is also **gentler at no cost to pacing**: a focus-fired character can be ground down but not *deleted in a single round*, while big fights still resolve in the same number of rounds. Use it as the default for swarm fights; reserve the per-attacker rolls for small, dramatic exchanges.
 
 **Defend:** Spend your Action. Until the next Declare Intent phase, gain +3 to opposed rolls when attacked. If you win these opposed rolls, you avoid the attack but deal no damage unless an ability says otherwise. Defend is declared during Declare Intent, applies against multiple attackers, and is meant to preserve life rather than stall encounters forever.
 
@@ -519,14 +538,18 @@ The Supply Die is an abstract tracker for the party's combined provisions, gear 
 
 Hazards are obstacles with their own **Integrity** pool. The party chips away at them with appropriate rolls until the Integrity is depleted. Hazards are treated as opposition: they have a DC, and the standard tier rules apply from both sides. Integrity is not Resolve; Resolve remains personal social staying power and Strain fuel.
 
-| Hazard Tier | DC | Integrity | Expected Pacing | Examples |
+| Hazard Tier | DC | Integrity (party of 4) | Expected Pacing | Examples |
 |------------|-----|-----------|-----------------|---------|
-| Minor | 8 | 6 | 1–2 turns | Locked door, shallow ravine, stuck mechanism |
-| Standard | 11 | 12 | 3–4 turns | Flooded river, trapped corridor, crumbling wall |
-| Major | 14 | 18 | 4–5 turns | Collapsing bridge, raging fire, fortified barricade |
-| Epic | 17+ | 24+ | Set-piece challenge | Volcano crossing, cursed mega-structure, planar storm |
+| Minor | 8 | 8 | 1–2 turns | Locked door, shallow ravine, stuck mechanism |
+| Standard | 11 | 24 | 3–4 turns | Flooded river, trapped corridor, crumbling wall |
+| Major | 14 | 14 † | 4–5 turns | Collapsing bridge, raging fire, fortified barricade |
+| Epic | 17+ | 20+ † | Set-piece challenge | Volcano crossing, cursed mega-structure, planar storm |
 
-**Resolving a Hazard:** Each character who acts against the Hazard rolls Attribute + Skill vs. the Hazard's DC. On success, deal MoS as damage to the Hazard's Integrity. When the Hazard's Integrity reaches 0, it is overcome. Only characters with a distinct useful approach may damage a Hazard in the same round. Other characters may Aid, protect the party, scout, stabilize, manage supplies, reduce Heat, or handle consequences.
+**Resolving a Hazard:** Each round, **every** character who can meaningfully act rolls their Attribute + Skill vs. the Hazard's DC — a Hazard is a group effort, like a fight, not a solo check. On success, deal **half your Margin of Success (round up)** as damage to the Hazard's Integrity (a margin of 1–2 deals 1, 3–4 deals 2, 5–6 deals 3). When Integrity reaches 0, the Hazard is overcome. The specialist with the right skill still does the heavy lifting — a bigger Margin deals more and fails less — but everyone contributes, and no single great roll wipes the obstacle out.
+
+Characters acting on the same Hazard should each take a **distinct useful approach** (find the ford, rig the rope, brace the timbers, coordinate). A character with no distinct approach left may **Aid** a teammate (+2), protect the party, scout, stabilize, manage supplies, reduce Heat, or handle consequences — but the GM is encouraged to frame Hazards with enough angles that the whole party can engage. There is **no limit** on how many distinct approaches work a Hazard at once.
+
+**Sizing Integrity — make it last.** Integrity is not a fixed value to memorize; it is set so the Hazard lasts its expected pacing. A good rule of thumb for a routine obstacle is **about 6 Integrity per contributing character** (hence ~24 for a four-person party at Standard). Scale it to *your* table — a smaller party needs less. † A Hazard that is **Dangerous** or that **worsens** (see below) already stretches the scene on its own, because failures cost Wounds and stack penalties round over round; such Hazards need *less* raw Integrity than a routine one to run the same number of turns, which is why the Major and Epic values above are lower than Standard. Set Integrity to the pacing you want, not to a number that "looks tougher."
 
 **Hazards Fight Back:** When a character loses against a Hazard, the Hazard "succeeds" against them. The GM applies the Hazard's tier of success: a Standard Success might mean wasted effort; a Critical Success (triggered by the character's Critical Failure, natural 3–5) means real consequences. For example: The river pulls them under (1 Wound), the bridge collapses beneath them (Prone), or the fire cuts off retreat (Exposed).
 
@@ -635,7 +658,7 @@ Each Domain Action is an opposed roll — be it against a rival Domain, a DC set
 - **Levy:** Raise emergency forces. Roll vs. DC 11. On success, +2 to next Campaign roll, but Sovereignty takes 1 damage.
 
 **Administrative Actions (Cunning):**
-- **Espionage:** Gather intelligence or sabotage a rival. Opposed roll vs. target's Cunning. On success, learn strategic information or deal Sovereignty damage equal to ceil(MoS / 2). Requires Treasury Die roll.
+- **Espionage:** Gather intelligence or sabotage a rival. Opposed roll vs. target's Cunning. On success, learn strategic information or deal Sovereignty damage equal to **half your Margin of Success (round up)**. Requires Treasury Die roll.
 - **Develop:** Invest in infrastructure. Roll vs. DC 11. On success, heal 1 Stability or gain a situational bonus. Requires Treasury Die roll.
 - **Administer:** Efficient governance. Roll vs. DC 11. On success, next Treasury Phase roll gains +2. No Treasury Die roll required.
 
@@ -659,6 +682,12 @@ When two Domains are in open conflict, the Three Tiers apply at Domain scale:
 | Blockaded | Cannot take Develop actions | Spend a Domain Action to break free |
 | Destabilized | Cannot take Administrative actions | Spend a Domain Action to restore order |
 | Disgraced | -3 to next Diplomatic roll | Spend a Domain Action on damage control |
+
+### Outcomes — a Held Status Quo Is a Real Result
+
+Not every Domain conflict ends with someone's Sovereignty or Stability reduced to 0. A rivalry that grinds across several Seasons with neither side collapsing has **not** failed to resolve — **preserving control is a legitimate, intended outcome.** The coup was held off, the border held, the balance of power survived real pressure. Read an unresolved arc as the conflict *continuing* — a standing source of tension and story — rather than a stalemate to be forced or a sign the system "didn't work." Domains move at a deliberately ponderous, institutional pace; a few Seasons of pressure that change the situation without toppling anyone is the normal texture of large-scale play, not a stalled one.
+
+If a side wants a *decisive* end on its own terms, that is what personal play is for (below): a slow war of attrition between Domains can be cut short by a single daring mission, assassination, or negotiation that a Campaign roll never could. The Domain layer sets the stakes and generates the hooks; the table seizes the outcome.
 
 ### Domains and Personal Play
 
@@ -702,7 +731,7 @@ Each skill has a set of template Abilities. **Tier 1 Abilities (Expert)** are en
 **Tier 2 (Master, Strain):**
 - **Cleave:** On a successful attack, deal damage to a second enemy in the same Zone. The second target takes half damage (rounded up).
 - **Deathstroke:** When attacking an opponent who is Prone, Disarmed, or Exposed, deal +2 bonus Wounds on top of normal damage, to a maximum of 4 Wounds. You know how to finish a vulnerable enemy.
-- **Steel Curtain:** During the Declare Intent phase, you may declare yourself as the target of all attacks aimed at allies in your Zone. Attackers must roll against you instead of their chosen targets. Roll separately against each attacker, following the normal focus-fire rule.
+- **Steel Curtain:** During the Declare Intent phase, you may declare yourself as the target of all attacks aimed at allies in your Zone. Attackers must roll against you instead of their chosen targets. Resolve the incoming attacks with your table's Focus Fire procedure (per-attacker, or the Fast Variant if three or more attackers converge).
 
 #### Marksmanship (Might)
 
@@ -830,7 +859,7 @@ Each skill has a set of template Abilities. **Tier 1 Abilities (Expert)** are en
 **Tier 2 (Master, Strain):**
 - **Dismantle:** Reduce a relevant Engineering Hazard's Integrity by 5 + your Cunning. If this reduces the Hazard to 0, it is overcome. Locks open, traps disarm, barriers fall when the Integrity is depleted.
 - **Masterwork:** During a Long Rest, you may upgrade one weapon or piece of armor by one tier (Light → Standard, Standard → Heavy, etc.) until the next Long Rest.
-- **Siege Breaker:** Deal double MoS damage against Hazards and structures. Your engineering knowledge tells you exactly where to strike.
+- **Siege Breaker:** Against Hazards and structures, deal your **full Margin of Success** instead of the usual half — twice the normal rate. Your engineering knowledge tells you exactly where to strike.
 
 #### Lore (Cunning)
 
@@ -866,7 +895,9 @@ A duelist and a guard are Engaged in the same Zone. During Declare Intent, the d
 
 ### 2. Focus Fire with Multiple Defense Rolls
 
-Three raiders attack the same knight. Each raider rolls an attack, and the knight rolls separately against each one. Raider A loses, Raider B wins by MoS 2, and Raider C wins by MoS 5. Raider B deals `Weapon Base + 2 - Armor`, and because MoS 2 is a Success with Cost, the GM also applies a Reciprocal Cost. Raider C deals high normal damage from MoS 5, but does not gain a Critical Benefit unless the natural dice were 16–18.
+Three raiders attack the same knight. Resolved with **per-attacker** rolls (the granular default), the knight rolls separately against each one: Raider A loses, Raider B wins by MoS 2, and Raider C wins by MoS 5. Raider B deals `Weapon Base + 2 - Armor`, and because MoS 2 is a Success with Cost, the GM also applies a Reciprocal Cost. Raider C deals high normal damage from MoS 5, but does not gain a Critical Benefit unless the natural dice were 16–18.
+
+Because three attackers converged, the **Fast Variant is the recommended procedure here** (see Focus Fire): the knight rolls *once*, B and C both beat it, and only C's higher-damage hit lands in full — B's is capped at 1 Wound. Same speed to run, but the knight is worn down rather than risking deletion in a single round.
 
 ### 3. Social Duel with MoS + 1
 
@@ -878,11 +909,11 @@ A council debate begins at Reformers 6 / Traditionalists 6 / Undecided 18. The R
 
 ### 5. Exploration Hazard Using Integrity
 
-The party faces a Standard Hazard: a flooded river, DC 11 and Integrity 12. The scout uses Cunning + Fieldcraft to find a ford and wins by MoS 3, reducing Integrity to 9. The engineer rigs a rope line with Cunning + Engineering and wins by MoS 4, reducing Integrity to 5. A third character cannot make the same rope-line contribution, but may Aid, protect supplies, or watch for predators. When distinct useful approaches reduce Integrity to 0, the party crosses.
+The party faces a Standard Hazard: a flooded river, DC 11 and Integrity 24. All four cross together. The scout finds a ford (Cunning + Fieldcraft) and wins by Margin 3 — half, rounded up, is **2** Integrity. The engineer rigs a rope line (Cunning + Engineering) by Margin 4 — **2** more. The fighter braces the line (Might + Brawl) by Margin 2 — **1**. The face coordinates the crossing (Presence + Command) by Margin 5 — **3**. That is 8 Integrity this round, dropping the river 24 → 16; at that rate the crossing is a tense three-round affair rather than a single splash. If a fifth character had no fresh approach, they would Aid a teammate (+2) instead. When Integrity reaches 0, the party is across.
 
 ### 6. Domain Turn with Two Actions and Treasury Phase
 
-A guild-domain begins the Season with Sovereignty 12, Stability 5, and a d8 Treasury. In the Action Phase, leaders choose **Espionage** and **Administer**. Espionage beats a rival by MoS 4, so the guild either learns strategic information or deals `ceil(4 / 2) = 2` Sovereignty damage; because it requires expenditure, the Treasury Die is rolled and does not shrink on a 5. Administer succeeds against DC 11, granting +2 to the Treasury Phase. In the Treasury Phase, the guild rolls Cunning (State) +2 vs. DC 11 and succeeds, growing the Treasury from d8 to d10.
+A guild-domain begins the Season with Sovereignty 12, Stability 5, and a d8 Treasury. In the Action Phase, leaders choose **Espionage** and **Administer**. Espionage beats a rival by a Margin of 4, so the guild either learns strategic information or deals **2** Sovereignty damage (half of 4); because it requires expenditure, the Treasury Die is rolled and does not shrink on a 5. Administer succeeds against DC 11, granting +2 to the Treasury Phase. In the Treasury Phase, the guild rolls Cunning (State) +2 vs. DC 11 and succeeds, growing the Treasury from d8 to d10.
 
 ---
 
@@ -976,7 +1007,7 @@ Bosses may have a Resolve track (10 + Presence) so they can be targeted by socia
 
 ### Damage Formula
 
-`Weapon Base + MoS - Armor = Total Damage (minimum 1); Wounds = ceil(Damage / 3); normal hit cap 3 Wounds; Critical Lethal/specific ability cap 4 Wounds`
+`Weapon Base + MoS - Armor = Total Damage (minimum 1); Wounds = Damage / 3, rounded up; normal hit cap 3 Wounds; Critical Lethal/specific ability cap 4 Wounds`
 
 | Total Damage | Wounds |
 |-------------|--------|
@@ -1098,15 +1129,15 @@ Bosses may have a Resolve track (10 + Presence) so they can be targeted by socia
 ### Combat Procedure Notes
 
 - Declare intents before rolling. Secret lock-and-reveal is the default; Open Table Variant has the GM declare NPC intents first, then players declare PC intents.
-- Focus fire default: when multiple attackers target one defender, the defender rolls separately against each attacker. Fast Variant: defender rolls once; highest-damage successful hit deals full Wounds, each additional successful hit deals 1 Wound maximum.
+- Focus fire: per-attacker rolls for 1–2 foes; **Fast Variant recommended for 3+ attackers** (defender rolls once; highest-damage successful hit deals full Wounds, each additional hit deals 1 Wound max) — same pacing, but a focus-fired character can't be deleted in one round.
 - Defend: spend Action; until next Declare Intent phase, gain +3 to opposed rolls when attacked; if you win, you avoid the attack but deal no damage unless an ability says otherwise.
 - Range and Engagement are checked at declaration. If Engaged and leaving, Disengage. Movement alone does not avoid attacks from melee foes already in range.
 
 ### Influence, Hazards, and Domains
 
 - Influence Tracker: 30-point pool; win at 16 (two factions), lowering the bar by 2 per added faction (14 for three, 12 for four). Typical start 6 / 6 / 18 Undecided (two-faction) or 6 / 6 / 6 / 12 (three-faction). Each faction advances through its single lead voice; allies Assist. On a win, move half the Margin (round up) from Undecided; when Undecided is 0, take that amount from the faction with the most points. Resolve the whole round at once, measured against start-of-round standings. Critical Success moves +3 additional points or inflicts a Social Condition.
-- Hazard Integrity: Minor DC 8 / Integrity 6 / 1–2 turns; Standard DC 11 / Integrity 12 / 3–4 turns; Major DC 14 / Integrity 18 / 4–5 turns; Epic DC 17+ / Integrity 24+ / set-piece. Only distinct useful approaches may damage a Hazard in the same round.
-- Domain Vitality: Sovereignty = 10 + Unity. Stability usually 5 Boxes. Espionage can deal ceil(MoS / 2) Sovereignty damage; failed controversial Decree deals 2 Sovereignty damage; Critical Success against Sovereignty deals +2 or inflicts a Domain Condition.
+- Hazard Integrity (party of 4): Minor DC 8 / Int 8 / 1–2 turns; Standard DC 11 / Int 24 / 3–4 turns; Major DC 14 / Int 14 / 4–5 turns; Epic DC 17+ / Int 20+ / set-piece. Each round every able character rolls; a success deals **half its Margin (round up)** to Integrity. No cap on contributors. Size Integrity to ~6 per contributor for a routine obstacle, less for Dangerous/worsening ones (their difficulty extends the scene on its own).
+- Domain Vitality: Sovereignty = 10 + Unity. Stability usually 5 Boxes. Espionage deals half the Margin (round up) in Sovereignty damage; failed controversial Decree deals 2 Sovereignty damage; Critical Success against Sovereignty deals +2 or inflicts a Domain Condition.
 
 ### Abilities Quick Reference: Combat
 
@@ -1181,7 +1212,7 @@ Bosses may have a Resolve track (10 + Presence) so they can be targeted by socia
 | Engineering | T1 | Fortify Position | Short Rest: all allies +1 Armor until leaving Zone |
 | Engineering | T2 | Dismantle | Relevant Engineering Hazard loses Integrity equal to 5 + Cunning |
 | Engineering | T2 | Masterwork | Long Rest: upgrade one weapon or armor one tier until next Long Rest |
-| Engineering | T2 | Siege Breaker | Double MoS damage against Hazards and structures |
+| Engineering | T2 | Siege Breaker | Full Margin instead of half vs Hazards and structures (twice the normal rate) |
 | Fieldcraft | T1 | Pathfinder | Supply Die 1–2 doesn't Shrink when you're navigating |
 | Fieldcraft | T1 | Tracker | Once/Leg: ask GM what passed through area recently |
 | Fieldcraft | T1 | Forager | Short Rest: DC 11 roll for 1 bonus Wound healed, no Supply Die |
