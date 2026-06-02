@@ -1,6 +1,6 @@
-# Triad TTRPG Ruleset
+# Ortocorda TTRPG Ruleset
 
-Triad is a setting-agnostic tabletop roleplaying system built around one unified engine: **3d6, three attributes, and three pillars of play**.
+Ortocorda is a setting-agnostic tabletop roleplaying system built around one unified engine: **3d6, three attributes, and three pillars of play**.
 
 The active ruleset lives in **Version B**. Version A is an older archived rules track and should not be treated as the current rules reference.
 
@@ -14,7 +14,7 @@ Start here:
 
 ## Core Concept
 
-Triad is designed to be learned quickly and run consistently across combat, social conflict, and exploration.
+Ortocorda is designed to be learned quickly and run consistently across combat, social conflict, and exploration.
 
 The basic resolution engine is:
 
@@ -26,7 +26,7 @@ Higher total wins. Ties preserve the status quo. Margin determines how much prog
 
 ## Design Shape
 
-Triad is built around five major goals:
+Ortocorda is built around five major goals:
 
 1. **One mechanic for everything.** Combat, social scenes, and exploration all use the same roll-and-track procedure.
 2. **Small numbers.** Modifiers stay narrow so the 3d6 curve matters.
