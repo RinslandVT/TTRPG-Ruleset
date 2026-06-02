@@ -1,9 +1,9 @@
-# TRIAD — Playtest Packet
+# ORTOCORDA — Playtest Packet
 ### A self-contained, ~2-hour table test of the Version 1 core
 
 Everything you need to run one session is in this file — a one-page rules refresher, four ready-to-play
 characters, a three-scene adventure that exercises all three pillars, and a feedback sheet. You do **not**
-need the full rulebook open to run this, though `Triad_Core_v1.md` is the reference if a question arises.
+need the full rulebook open to run this, though `Ortocorda_Core_v1.md` is the reference if a question arises.
 
 **Default skin:** a low-fantasy frontier. To prove the engine is setting-agnostic, a *Sci-Fi reskin* line
 appears wherever it's relevant — swap the words, never the numbers.

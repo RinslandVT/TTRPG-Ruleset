@@ -1,6 +1,6 @@
-# Triad — Design Document (Version B)
+# Ortocorda — Design Document (Version B)
 
-> **Working title:** *Triad* (3d6 · three attributes · three pillars). Rename freely.
+> **Working title:** *Ortocorda* (3d6 · three attributes · three pillars). Rename freely.
 >
 > **Status:** Design planning. This document defines the *intent and shape* of the system,
 > not the final rules text. Decisions marked **[OPEN]** still need a call from the designer.

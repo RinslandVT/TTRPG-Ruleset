@@ -1,4 +1,4 @@
-# TRIAD — Core Rules
+# ORTOCORDA — Core Rules
 ### Version 1 *(working title)*
 
 A setting-agnostic tabletop roleplaying system built on three ideas: **three dice, three attributes,
