@@ -1,5 +1,5 @@
 # ORTOCORDA — Core Rules
-### Version 1 *(working title)*
+### Version 1
 
 A setting-agnostic tabletop roleplaying system built on three ideas: **three dice, three attributes,
 three pillars.** Combat, social conflict, and exploration all run on one mechanic, so the whole game is

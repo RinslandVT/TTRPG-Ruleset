@@ -1,6 +1,6 @@
 # Ortocorda — Design Document (Version B)
 
-> **Working title:** *Ortocorda* (3d6 · three attributes · three pillars). Rename freely.
+> **System frame:** 3d6 · three attributes · three pillars.
 >
 > **Status:** Design planning. This document defines the *intent and shape* of the system,
 > not the final rules text. Decisions marked **[OPEN]** still need a call from the designer.
