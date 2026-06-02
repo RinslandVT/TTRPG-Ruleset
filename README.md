@@ -8,8 +8,8 @@ The active ruleset lives in **Version B**. Version A is an older archived rules 
 
 Start here:
 
-- [`Version B/Triad_Core_v1.md`](Version%20B/Triad_Core_v1.md) — the active core rules document.
-- [`Version B/Triad_Playtest_Packet.md`](Version%20B/Triad_Playtest_Packet.md) — a self-contained playtest packet with a rules refresher, pre-generated characters, a three-scene adventure, and feedback prompts.
+- [`Version B/Ortocorda_Core_v1.md`](Version%20B/Ortocorda_Core_v1.md) — the active core rules document.
+- [`Version B/Ortocorda_Playtest_Packet.md`](Version%20B/Ortocorda_Playtest_Packet.md) — a self-contained playtest packet with a rules refresher, pre-generated characters, a three-scene adventure, and feedback prompts.
 - [`Version B/DesignDoc.md`](Version%20B/DesignDoc.md) — the design intent, constraints, and reasoning behind Version B.
 
 ## Core Concept
@@ -64,8 +64,8 @@ Use the playtest packet when testing the system at the table. Use the core rules
 ```text
 Version B/
   DesignDoc.md
-  Triad_Core_v1.md
-  Triad_Playtest_Packet.md
+  Ortocorda_Core_v1.md
+  Ortocorda_Playtest_Packet.md
 
 Version A/
   Archived earlier ruleset material.
