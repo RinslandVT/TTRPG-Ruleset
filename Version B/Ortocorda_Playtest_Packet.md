@@ -211,8 +211,13 @@ RAIDERS ×3 (mooks) — Vigor +1 · Body 2 each · Passive physical 11
 - **Pacing:** if any scene drags with no new pressure, cut to the result — the system expects ~3–5 exchanges.
 - **Passives you'll reuse:** unremarkable obstacle/bystander = **Passive 10**; a competent NPC = **10 + their Attribute**.
 - **Improvising a Hazard:** Track 3 (minor) / 8 (standard) / 12 (major); Passive 10/12/14; Bite = a Condition or 1 Body.
-- **Dials in play:** lethality is OFF by default (Downed = out, not dead) — flip Harrow's axe to **[Lethal]**
-  if your table wants teeth. Push refreshes between each of the three scenes.
+- **Dials in play:** lethality leans deadly in *tone* but the default *mechanic* is **defeat** (Downed = out,
+  not dead) — flip Harrow's axe to **[Lethal]** if your table wants teeth. Push refreshes between each of the
+  three scenes.
+- **⚠️ Watch — healing vs. pacing (open tuning question, finding A3):** *Second Wind / Mend / Rally* each
+  restore **2** to a Track. With even attacks averaging ~0.6 hits, a heal undoes ~3 attacks — strong enough
+  it *may* stall fights. **Run it twice if you can:** once as written, once with **capped healing** (heal 1,
+  or once-per-scene per target, never above starting max). Note which felt better — see feedback Q7b.
 
 ---
 
@@ -233,6 +238,7 @@ and clarity.** After play, jot answers:
 5. Did players spend Push, or hoard it? Did the per-scene refresh feel right?
 6. Were the abilities clear from the cards alone? Any that were useless, or obviously too strong?
 7. Did Knacks (free) vs Powers (Push) feel like a meaningful split?
+7b. **Healing (A3):** did *Second Wind / Mend / Rally* keep a fight from ever resolving, or feel fair? If you tried the capped-healing variant, which was better?
 
 **Clarity & danger**
 8. Any moment you had to invent a rule or couldn't find an answer? (write the exact situation)
