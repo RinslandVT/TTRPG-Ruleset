@@ -31,7 +31,7 @@ The number you must beat is one of two things:
   or a static obstacle):
 
 ```text
-Passive = 10 + relevant Attribute   (+2 if the target is Trained in a fitting defense, or is actively guarding)
+Passive = 10 + relevant Attribute   (+2 if the target is Trained in a fitting defense)
 ```
 
 An ordinary obstacle sits at **10**; a formidable one rises with its Attribute. (Never use a single flat
@@ -49,6 +49,11 @@ Win by 10+   →  3 hits
 A **hit** removes one point from the relevant **Track** — Body, Composure, or a Hazard (see §2). Equipment
 and abilities may attach **riders** (a condition, an opening) to a hit without changing this math.
 
+> **The ceiling (and why it's fine).** Hit-boosters can stack on one attack — margin (up to 3) + a high
+> triple (+1) + **[Brutal]** (+1) + **Marked** (+1) — enough to drop a full Body 5 in a single blow. That
+> takes the target already **Marked**, a once-per-scene **[Brutal]**, *and* a lucky crit, so it's rare, and
+> it fits the deadly tone (§10.2). When you need an answer, that's what **Ward** and **Unbreakable** are for.
+
 ### 1.4 Triples
 The only special dice result is **three matching dice**:
 
@@ -63,10 +68,13 @@ and severity comes from the *winner's* margin.
 ### 1.5 Modifiers
 To keep the dice meaningful, bonuses stay small:
 
-- Situational bonuses come in **+2 steps** and **cap at +4 total** on any single roll.
+- **Situational bonuses** — *everything that isn't Attribute or Trained*: gear tags, positioning, Help, and
+  Condition-granted bonuses (e.g. an **Exposed** target hands attackers +2) — come in **+2 steps** and **cap
+  at +4 total** on any single roll. Add up everything that applies; if the total exceeds +4, take the largest
+  sources up to +4 and ignore the rest.
 - **Attribute** and the **Trained +2** are intrinsic — they don't count against the +4 cap.
 - **Penalties are never capped** — being Exposed, Shaken, or wounded should stay dangerous.
-- Only **one bonus from an ally** can apply to a given roll.
+- Only **one bonus from an ally** can apply to a given roll (counted before the +4 cap).
 
 ---
 
@@ -106,6 +114,8 @@ note card and takes a few minutes.
 Standard:  +2 / +1 / 0
 Sharp:     +3 / +1 / −1     (one peak, one real weakness)
 ```
+*Sharp* is strong when you get to choose your approach — so the GM should make scenes that press your **−1**
+(a fight for the brute, a locked door for the talker), turning that weakness into real drama.
 
 **3 — Tracks.** Everyone starts with:
 ```text
@@ -124,8 +134,8 @@ catalog, or take a ready-made starter pack (§6.6).
 
 **7 — Gear.** Take a few items described by **tags** (§8), and name one signature item tied to your concept.
 
-**8 — Bonds.** Write one connection to another character and one personal drive. These are the GM's hooks
-and the natural use for *Lend Strength* (§6).
+**8 — Bonds.** Write one connection to another character and one personal drive. These are the GM's hooks —
+and, if you take it, the natural use for *Lend Strength* (§6).
 
 **Your Passive defenses** (what others roll against when you aren't actively resisting) are derived once:
 ```text
@@ -144,17 +154,30 @@ Bond: "I owe Kerrin my life." · Passives 11 / 12 / 10.
 ## 4. The Conflict Loop
 
 Most of the game is single rolls. Run the **Conflict Loop** when a scene is *contested and the outcome
-matters* — a fight, a negotiation you can lose, a dangerous crossing. A serious conflict should resolve in
-about **3–5 exchanges.**
+matters* — a fight, a negotiation you can lose, a dangerous crossing. A **party-scale** conflict — several
+characters bringing pressure to bear — usually resolves in about **3–5 exchanges.** An even **duel between
+peers** runs longer (roughly 6–7), because two matched rolls cancel out; that's expected and suits a
+climactic one-on-one. If a scene drags with no new pressure, cut to the result (§4.7).
 
 ### 4.1 Frame the scene
-The GM states:
+A **scene** is a single continuous situation in **one location** — all play, roleplay and combat alike,
+happens inside one. Its internal geography is the **zones** (below): the gate, the courtyard, and the wall
+are zones *within* one scene, not separate scenes. A scene **ends** when its situation resolves and the
+group moves to a new place or a clear jump in time — and that boundary is the game's reset line: crossing it
+refreshes **Push** (§4.9), resets **[Armor]** and *once/scene* abilities, and clears lingering **Conditions**.
+An **unresolved conflict is still one scene** even as it spills across zones or rooms — you don't refresh by
+stepping over a threshold mid-fight. The GM frames where a scene begins and ends.
+
+To open a scene, the GM states:
 - **The stakes** — which Track is in play and what hitting **0** means here.
 - **The zones** — 2–5 named areas (the gate / the courtyard / the wall). Place everyone in a zone.
 
 ### 4.2 Order of action
-- **Tense scene** (fight, chase, live hazard): each participant rolls **3d6 + Wits** once; act highest to
-  lowest, ties together. Keep that order all scene.
+- **Tense scene** (fight, chase, live hazard): each participant rolls **3d6 + the Attribute that fits how
+  they enter the danger** — **Vigor** (force, speed, physical readiness), **Wits** (alertness, tactics,
+  perception), or **Presence** (command, intimidation, seizing the moment). Act highest to lowest, ties
+  together; keep that order all scene. *(Using the fitting Attribute keeps Wits from owning every fight's
+  initiative — the same "approach sets the Attribute" idea as the pillars.)*
 - **Conversational scene:** skip dice — go around the table or let the fiction decide who speaks.
 
 ### 4.3 On your turn
@@ -179,7 +202,10 @@ At the **start of your turn**, resolve ongoing Conditions (e.g. lose 1 to *Bleed
 - **Two+ zones away = Far** — rifles, long lines, ranged powers.
 
 Actions and gear state the range they need. Closing on a hostile or crossing dangerous ground may itself
-require a roll.
+require a roll. **Breaking away** works the same: a foe in your zone can contest your Move (an opposed roll)
+to stop you slipping off — so a ranged attacker can't kite forever, and with only 2–5 zones there's always a
+back wall. *(A grittier table can add a* **Charge** *— move into Close and attack at −2 — but the contested
+Move is usually enough.)*
 
 ### 4.5 The Exchange
 When your action meets opposition:
@@ -208,16 +234,23 @@ If players are repeating the same action with no new pressure, cut to the result
   unconscious, captured, or driven off — and recover afterward. If the harm came from a **[Lethal]** source
   or the GM declared **deadly stakes**, a Downed character dies or suffers a lasting consequence unless an
   ally reaches them. The GM sets this *before* the dice.
-- **Composure 0 → Yields.** The character concedes the social conflict — agrees, breaks, withdraws, or is
-  talked down. They are unharmed; they have lost this contest.
+- **Composure 0 → Yields.** The loser concedes the social contest. For an **NPC**, the GM narrates how —
+  agrees, breaks, withdraws, or is talked down. For a **PC**, the *player* chooses **how** they yield:
+  concede the point at issue, withdraw from the exchange, or accept a Condition or cost to save face — but
+  the table never dictates a PC's actual beliefs or feelings. Either way the loser is unharmed; they have
+  lost *this contest*, not their mind.
 - **Hazard 0 → Overcome.** The obstacle is beaten — the pass is crossed, the vault opens, the mystery breaks.
 
 ### 4.8 Recovery
 - **Conditions** clear at the end of the scene (or sooner — see §5).
-- A **Rest** (a safe break in the fiction) restores **Body and Composure to full**.
+- **Tracks do *not* restore at scene-end** — only a **Rest** brings **Body and Composure back to full.** A
+  Rest is **a genuine beat of safety**: no active threat, and the GM agrees the situation has truly calmed.
+  By default it costs no special time or resource — but you cannot Rest while a threat is live or a conflict
+  is unresolved. *(Grittier settings can require downtime or a resource cost — see §10.2.)*
 - Mid-scene, only abilities (*Second Wind*, *Mend*, *Rally*) restore Tracks.
 
-Wounds are dangerous in the moment but not a long attrition grind — each conflict starts you fresh.
+Because Tracks carry through scene changes until a Rest, a multi-room delve or a long journey still wears
+you down — but each **Rest** starts you fresh. Wounds are dangerous in the moment, not a permanent grind.
 
 ### 4.9 Push refreshes per scene
 Your **Push refreshes to its maximum at the start of each scene** (§6.2). Spend it on Powers anywhere in
@@ -242,6 +275,13 @@ Six shared conditions cover the whole game; they work identically in every pilla
 **Clearing a condition:** it ends when a fitting ability removes it, when you spend an Action to shake it
 off in a beat of safety (GM's call), or when the scene ends. *Exposed* and *Marked* clear on their own
 stated window.
+
+**Conditions don't stack with themselves.** Re-applying one you already have just refreshes its window — a
+second *Shaken* doesn't make it −4. Different conditions still pile up (*Shaken* + *Exposed* is a real,
+dangerous swing), they just can't spiral past their stated values.
+
+**Your free defense roll counts as one of "your own rolls,"** so *Shaken* (−2) applies to it — vulnerability
+is meant to bite. With non-stacking, that stays a sharp single −2, never a runaway.
 
 ---
 
@@ -298,13 +338,13 @@ like Theme (Blade, Voice…) are just filters — take any ability in any order.
 #### Voice — social influence
 - **Cutting Remark** — *Knack · Social* · On a Composure hit by 5+ → also inflict Shaken. · *Fantasy: a withering insult · Sci-Fi: a damning leak.*
 - **Rally** — *Power 1 · Any* · Action → restore 2 Composure to an ally (or clear Shaken) and +2 to their next roll. · *Fantasy: a captain's exhortation · Sci-Fi: a steadying word over comms.*
-- **Address the Room** — *Power 1 · Social* · Make one social push against a whole group's Passive instead of one target. · *Fantasy: a speech to the court · Sci-Fi: a station-wide broadcast.*
+- **Address the Room** — *Power 1 · Social* · Make one social push against a whole group's **Passive** (§10.1) instead of one target. · *Fantasy: a speech to the court · Sci-Fi: a station-wide broadcast.*
 - **Composed** — *Knack · Social* · Ignore Shaken on yourself; reduce the first Composure hit you take each scene by 1. · *Fantasy: serene discipline · Sci-Fi: a negotiator's trained calm.*
 
 #### Cunning — guile & wits
 - **Read the Room** — *Knack · Social/Exploration · once/scene* · Ask the GM one true thing about a person, group, or place. · *Fantasy: a courtier's eye · Sci-Fi: a tac-scanner overlay.*
 - **Feint** — *Knack · Combat/Social* · Roll Wits for one attack or push; on a win, inflict Exposed instead of extra hits. · *Fantasy: a false opening · Sci-Fi: spoofed telemetry.*
-- **Misdirection** — *Power 1 · Any* · React when targeted → redirect the hostile action to another valid target you can point to. · *Fantasy: slip behind the guard · Sci-Fi: an ECM decoy.*
+- **Misdirection** — *Power 1 · Any* · React when targeted → redirect the hostile action to another **enemy or neutral** within its original range/line (never an ally); resolve it against the new target. · *Fantasy: slip behind the guard · Sci-Fi: an ECM decoy.*
 - **Foresight** — *Power 1 · Any* · React when a foe beats you → they re-roll and keep the lower. · *Fantasy: a flash of danger-sense · Sci-Fi: a predictive assist.*
 
 #### Pathfinder — exploration & survival
@@ -314,12 +354,12 @@ like Theme (Blade, Voice…) are just filters — take any ability in any order.
 - **Overcome** — *Power 1 · Exploration* · Action vs a Hazard → +2 hits on a win, or 1 hit even on a tie. · *Fantasy: a heroic feat · Sci-Fi: brute-force the override.*
 
 #### Command — teamwork (any pillar)
-- **Coordinate** — *Knack · Any* · Give an ally +2 on their next roll; usable as a free action once per round and reaches any zone. · *Fantasy: a barked order · Sci-Fi: a squad comms call.*
+- **Coordinate** — *Knack · Any* · Give an ally +2 on their next roll; usable as a free action once per round and reaches any zone (still one ally-bonus per roll, §1.5). · *Fantasy: a barked order · Sci-Fi: a squad comms call.*
 - **Lend Strength** — *Knack · Any* · Free → give 1 of your Push to an ally (they may exceed their normal max until they spend it). · *Fantasy: an oath-bond · Sci-Fi: a shared power cell.*
 - **Battle Plan** — *Power 1 · Any · once/scene* · Action → grant each ally one re-roll to use this scene. · *Fantasy: a war-council plan · Sci-Fi: a pre-loaded op-script.*
 
 #### Adept — the "special" slot (magic / psionics / high-tech)
-- **Blast** — *Power 1 · Combat* · One attack roll vs a whole zone/group; each target takes hits by your margin. · *Fantasy: a gout of flame · Sci-Fi: a frag charge · Psionic: a mind-spike.*
+- **Blast** — *Power 1 · Combat* · One attack roll vs a whole zone/group; compare it to **each target's Passive** (10 + their Attribute) and apply hits by that target's margin. · *Fantasy: a gout of flame · Sci-Fi: a frag charge · Psionic: a mind-spike.*
 - **Mend** — *Power 1 · Any* · Action → restore 2 Body to a touched ally. · *Fantasy: healing light · Sci-Fi: medi-gel · Tech: repair nanites.*
 - **Ward** — *Power 1 · Any* · React → negate the next single hit or Condition against you or an ally in Close. · *Fantasy: a shimmering shield · Sci-Fi: a deflector field.*
 - **Sense the Unseen** — *Knack · Any · once/scene* · Ask the GM what is hidden, masked, or supernatural here. · *Fantasy: mage-sight · Sci-Fi: a multi-spectral scan.*
@@ -374,7 +414,7 @@ approach — it never inflates the core numbers. Common tags:
 | **[Reach]** | Strike a foe in an adjacent zone as if Close. |
 | **[Long]** | Functions at Far range. |
 | **[Lethal]** | Being Downed by this weapon means death or lasting harm (see §4.7). |
-| **[Armor N]** | Ignore the first **N** hits you would take each scene. |
+| **[Armor N]** | Reduce incoming hits by up to **N** total per scene, applied as they arrive (a 3-hit blow is cut to 3−N). |
 | **[Brutal]** | Once per scene, add +1 hit on a winning attack. |
 | **[Concealable]** | +2 to relevant rolls to hide, smuggle, or surprise with it. |
 | **[Loud]** | Using it draws attention — expect the stakes to rise. |
@@ -406,18 +446,28 @@ Each round, PCs take turns and roll against the Hazard's **Passive**:
 
 At **Track 0**, the Hazard is overcome.
 
+*Why losing hurts here, when a missed attack in combat doesn't: a Hazard has no roll of its own to defend
+with, so its only way to threaten you is the **Bite** on your failed roll. That's the same danger a
+combatant poses by hitting back — just resolved on **your** roll instead of theirs.*
+
 ### 9.3 The distinct-approaches rule
 In a single round, **only distinct, fictionally-justified approaches damage a Hazard.** Three characters
 can't all make the same roll into the same pool — but cutting a path, scouting the safe route, and watching
 for danger are three real angles and all count. Characters without a fresh approach can still **Help**,
 **Defend**, or reposition.
 
+**Quick test:** an approach is *distinct* if it uses a **different Attribute**, targets a **different Trait
+or phase** of the Hazard, or changes the situation in a genuinely new way. Two PCs using the *same Attribute
+on the same Trait* don't both progress — the second should **Help** the first instead.
+
 ### 9.4 Static vs. dynamic
 - **Static** (a blizzard, a ravine, a locked vault): takes no turn; it acts only through the **Bite** when a
-  PC fails.
+  PC fails — the Bite *is* its substitute for a turn.
 - **Dynamic** (a hunting beast, a rising flood, a closing patrol): takes a **turn in the order** and acts —
-  applying its Bite to threatened zones, or rolling like a combatant. A pure creature can simply use combat
-  rules with **Body** as its Track.
+  applying its Bite to threatened zones, or rolling like a combatant. Because it gets its own turn, a
+  dynamic Hazard does **not** also Bite on a PC's failed roll (that would threaten twice for one danger) — a
+  failed roll against it simply makes no progress. A pure creature can use combat rules with **Body** as its
+  Track. *(A deliberately punishing Major/Epic Hazard may do both — declare it up front.)*
 
 ### 9.5 Sizing a Hazard
 Pick the Track from how long you want the scene to last, then set Passive/Bite from how dangerous it should feel.
@@ -429,7 +479,9 @@ Standard    8                 12        a Condition, or 1 Body                 3
 Major       12 (or phased)    14        1–2 Body, or a harsh Condition         5+
 Epic        phased gates (~6 each, behind fictional unlocks)   14–16   2 Body / severe   set-piece
 ```
-*(Track sizes assume 2–3 distinct approaches contribute each round, per §9.3 — fewer contributors run longer.)*
+*(Track sizes assume 2–3 distinct approaches contribute each round, per §9.3. Rule of thumb: **Track ≈ 2–3 ×
+the distinct approaches you expect per round** — so size down for a solo PC or a small party, or the scene
+drags and the Bite grinds them.)*
 **Epic Hazards never use one giant pool** — build them as 2–3 gated phases behind fictional keys.
 
 ### 9.6 Journeys
@@ -456,22 +508,39 @@ the chain — not any one roll — is the real pressure.
 NPCs use the same sheet, kept light. Give them one or two Attribute values, a Track, and 0–2 abilities.
 
 ```text
-Mook       Body 2–3   · acts in groups; often resolved with one shared defense roll per group
+Mook       Body 2–3   · acts in groups; one shared defense roll per group
 Rival      Body 5     · a peer; 1–2 abilities
 Boss       Body 8–10  · a set-piece; 2–3 abilities, sometimes phased like an Epic Hazard
 ```
-A social or environmental adversary uses **Composure** or a **Hazard Track** in place of Body. Set an
-NPC's Passive defenses at **10 + their Attribute** as usual.
+A social or environmental adversary uses **Composure** or a **Hazard Track** in place of Body.
+
+**Attack & defense rolls.** An NPC or dynamic Hazard **attacks and defends** with `3d6 + its key Attribute
+(+2 if a fitting specialty applies)`; its **Passive** is **10 + that Attribute** as usual. A non-creature
+Hazard with no Attribute uses its difficulty step as that bonus — **+0 / +2 / +4** (Minor / Standard–Major /
+Epic).
+
+**Mook groups.** A cluster of mooks acts as one unit: **one attack roll** at its Attribute, **+1 per extra
+mook beyond the first (cap +4)**, and **one shared defense roll**. When you damage a group, each mook is one
+**Body 2–3 block**; hits beyond a block's remaining Body **carry to the next mook**, so a strong blow can
+drop several weak foes at once.
+
+**Group Passive** (for whole-group effects like *Blast* or *Address the Room*): **10 + the highest relevant
+Attribute in the group** (+2 if the group is prepared, Trained, or entrenched).
 
 ### 10.2 Setting Dials
 Tune the game to genre by adjusting content, never the core loop:
-- **Lethality** — the headline dial. Deadly by default; use the **[Lethal]** tag and **deadly stakes** for
-  grittier or gunfight-heavy play, and reserve them for cinematic games. You may also set **Body 4**
-  (grittier) or **Body 6** (pulpier).
+- **Lethality** — the headline dial. Ortocorda **leans dangerous in tone** — stakes are real — but the
+  default *mechanic* is **defeat, not death**: Body 0 means Downed (captured, unconscious, or driven off,
+  per §4.7). A **[Lethal]** source or declared **deadly stakes** escalates that same 0 to death — dial it up
+  for gritty or gunfight-heavy play, and in cinematic games reserve it for villains, assassinations, and
+  climaxes. You may also set **Body 4** (grittier) or **Body 6** (pulpier).
 - **Supply** *(optional, survival play)* — a single party pool (start ~6) that travel and many Bites drain
   instead of Body. At Supply 0, Bites hit Body directly and the party is *Worn* (−2 to recover Conditions)
   until resupplied.
 - **Push refresh** — per scene by default; a grittier game may refresh only on a Rest, a pulpier one faster.
+- **Rest cost** — by default a Rest is just a GM-judged beat of safety (§4.8). A grittier survival game can
+  require real downtime (e.g. ~an hour) or a cost (spend a **Supply**, reach a safe haven) to Rest, and may
+  grant only partial recovery without it.
 - **Prepared Loadout** *(optional)* — for spell-prep fantasy, cap how many Powers are *ready* per Rest.
   Knacks are never affected.
 - **Attribute growth** — the optional Tier-3 bump can be switched off entirely for a flat-power campaign.

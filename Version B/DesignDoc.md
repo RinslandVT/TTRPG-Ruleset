@@ -184,11 +184,13 @@ The core never mentions a genre. Settings are produced by swapping **content, no
   scene") so any genre can name them.
 - **A "Setting Dial" appendix** (later): lethality, tech/magic skin, tone — adjusted by tweaking
   Track sizes and which abilities exist, never the core loop.
-  - **Lethality is the headline dial, and it leans deadly by default.** What "Body 0" means is set per
-    setting: a sword duel might leave you Downed and at the victor's mercy, while a firefight is far more
-    likely to be lethal. This can be expressed *within* a setting through **weapon tags** (e.g. a
-    `[Lethal]` tag makes Body-0 mean death rather than defeat), so the same engine runs a cinematic
-    swashbuckler and a grim modern thriller without touching the core.
+  - **Lethality is the headline dial. The system leans *dangerous in tone*, but the default *mechanic* is
+    defeat, not death.** Body 0 means Downed (at the victor's mercy: captured, beaten, driven off); a
+    `[Lethal]` weapon tag or declared deadly stakes escalates that same Body 0 to death. So what "Body 0"
+    means is set per setting — a sword duel leaves you Downed, a firefight is far more likely lethal —
+    expressed *within* a setting through tags, so the same engine runs a cinematic swashbuckler and a grim
+    modern thriller without touching the core. *(Tone is deadly-leaning; the mechanic is defeat-by-default,
+    death-on-tag — keep the two distinct.)*
 
 ---
 
@@ -218,7 +220,7 @@ At Hazard 0 the pass is crossed.
 - ✅ **Fuel resource:** **Push** — base **2**, grows at milestones, **refreshes per scene** by default. Free Knacks vs. Push-costing Powers as the anti-spam lever. *(§5)*
 - ✅ **Exploration model:** Hazard-as-opponent. *(§3)*
 - ✅ **Margin bands & Track sizes:** 0–4 / 5–9 / 10+ and Body/Composure/Hazard = 5 — **adopted, pending a numbers sim** to confirm pacing before final lock. *(§4)*
-- ✅ **Death/yield stakes:** **deadly-leaning by default**, but set **per setting** (and even per weapon/tag — a gunfight is lethaler than a duel of swords). A Setting Dial. *(§6)*
+- ✅ **Death/yield stakes:** **deadly-leaning in *tone*, defeat-by-default in *mechanic*** (Body 0 = Downed; `[Lethal]`/deadly stakes escalate to death), set **per setting** (and even per weapon/tag — a gunfight is lethaler than a duel of swords). A Setting Dial. *(§6)*
 - ✅ **Position/range:** lightweight **abstract zones** (table-mini friendly, no grid). *(§1, §3)*
 - ✅ **Starting loadout:** 2 Knacks + 1 Power, 3 Trained skills, array +2/+1/0 (or sharp +3/+1/−1), flat Body 5 / Composure 5, Push 2. *(§13)*
 - ✅ **Exploration resources / Supply:** Hazards use a **Bite** on failed rolls (no core resource track); **Supply** is an optional survival Setting Dial. *(§14.7)*
@@ -463,7 +465,9 @@ across rounds until an ability or a beat of safety removes them.
   guns reach Near/Far. At **Body 0 → Downed** (lethal-by-default per §6).
 - **Social** — Track: the target's **Composure**. The speaker rolls (Presence, or Wits/Vigor by approach)
   vs the target's resist roll or Passive `10 + Presence`. "Zones" can model debate positions or just be
-  dropped. At **Composure 0 → the target yields**.
+  dropped. At **Composure 0 → the target yields**. *(PC agency: a PC reduced to Composure 0 yields the
+  contest, but the **player** authors how — concede, withdraw, or take a cost — and is never told what to
+  believe. Social pressure moves the scene, not the character's mind.)*
 - **Exploration** — Track: the **Hazard's** integrity. PCs roll vs the Hazard's **Passive**; a static
   hazard doesn't roll back, and failed rolls instead cost the party (Body / Supply / time). A *dynamic*
   hazard (a hunting beast, a closing trap) takes turns and rolls like a combatant. At **Hazard 0 → overcome**.
