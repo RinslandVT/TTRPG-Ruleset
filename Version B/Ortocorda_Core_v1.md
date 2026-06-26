@@ -37,6 +37,17 @@ Passive = 10 + relevant Attribute   (+2 if the target is Trained in a fitting de
 An ordinary obstacle sits at **10**; a formidable one rises with its Attribute. (Never use a single flat
 number for everything — difficulty should reflect the thing you're acting against.)
 
+A **fitting defense** is a Trained skill that plausibly hardens the targeted Passive: a Fight/Athletics
+skill for **physical**, a Resolve/Composure skill for **mental**, a Notice/Survival skill for **awareness**.
+The +2 covers a *deliberate, prepared* defense (a fortified position, a guard who has set themselves) — an
+**unaware or surprised** target does **not** add it, because the whole reason you're rolling against a
+Passive is that they aren't bringing that competence to bear.
+
+> **When do you ever use a Passive in combat?** Almost never — once a fight starts you always roll your free
+> defense (§4.6). Use a Passive only when the target is unaware, helpless, or otherwise not in a position to
+> roll: a surprise strike, an inanimate obstacle, an out-of-combat task. The three derived Passives on your
+> sheet are for those moments, not your turn-by-turn combat defense.
+
 ### 1.3 Margin & Hits
 *Hits* are the universal currency of effect. How much you win by determines how many you land:
 
@@ -180,6 +191,11 @@ To open a scene, the GM states:
   initiative — the same "approach sets the Attribute" idea as the pillars.)*
 - **Conversational scene:** skip dice — go around the table or let the fiction decide who speaks.
 
+> **When does talk become a social Conflict?** Roll a Composure contest only when a participant **actively
+> resists** *and* there is a **real stake** in shifting their position — a held belief, a decision they're
+> defending, something to lose by yielding. Absent both, just talk it out; not every conversation drains
+> Composure, and a one-line request the other side is happy to grant never needs a roll.
+
 ### 4.3 On your turn
 In any order, you may take:
 - **One Action** — the thing you roll for (attack, persuade, overcome a hazard, use a Power), or one of the
@@ -247,7 +263,8 @@ If players are repeating the same action with no new pressure, cut to the result
   Rest is **a genuine beat of safety**: no active threat, and the GM agrees the situation has truly calmed.
   By default it costs no special time or resource — but you cannot Rest while a threat is live or a conflict
   is unresolved. *(Grittier settings can require downtime or a resource cost — see §10.2.)*
-- Mid-scene, only abilities (*Second Wind*, *Mend*, *Rally*) restore Tracks.
+- Mid-scene, only abilities (*Second Wind*, *Mend*, *Rally*) restore Tracks. **No heal can lift a Track above
+  its starting maximum** — restore *up to* full, never past it.
 
 Because Tracks carry through scene changes until a Rest, a multi-room delve or a long journey still wears
 you down — but each **Rest** starts you fresh. Wounds are dangerous in the moment, not a permanent grind.
