@@ -126,7 +126,7 @@ Standard:  +2 / +1 / 0
 Sharp:     +3 / +1 / −1     (one peak, one real weakness)
 ```
 *Sharp* is strong when you get to choose your approach — so the GM should make scenes that press your **−1**
-(a fight for the brute, a locked door for the talker), turning that weakness into real drama.
+(a fight for the brute, a locked door for the talker), turning that weakness into drama.
 
 **3 — Tracks.** Everyone starts with:
 ```text
@@ -192,7 +192,7 @@ To open a scene, the GM states:
 - **Conversational scene:** skip dice — go around the table or let the fiction decide who speaks.
 
 > **When does talk become a social Conflict?** Roll a Composure contest only when a participant **actively
-> resists** *and* there is a **real stake** in shifting their position — a held belief, a decision they're
+> resists** *and* there is **something at stake** in shifting their position — a held belief, a decision they're
 > defending, something to lose by yielding. Absent both, just talk it out; not every conversation drains
 > Composure, and a one-line request the other side is happy to grant never needs a roll.
 
@@ -260,7 +260,7 @@ If players are repeating the same action with no new pressure, cut to the result
 ### 4.8 Recovery
 - **Conditions** clear at the end of the scene (or sooner — see §5).
 - **Tracks do *not* restore at scene-end** — only a **Rest** brings **Body and Composure back to full.** A
-  Rest is **a genuine beat of safety**: no active threat, and the GM agrees the situation has truly calmed.
+  Rest is **a beat of safety**: no active threat, and the GM agrees the situation has calmed.
   By default it costs no special time or resource — but you cannot Rest while a threat is live or a conflict
   is unresolved. *(Grittier settings can require downtime or a resource cost — see §10.2.)*
 - Mid-scene, only abilities (*Second Wind*, *Mend*, *Rally*) restore Tracks. **No heal can lift a Track above
@@ -294,7 +294,7 @@ off in a beat of safety (GM's call), or when the scene ends. *Exposed* and *Mark
 stated window.
 
 **Conditions don't stack with themselves.** Re-applying one you already have just refreshes its window — a
-second *Shaken* doesn't make it −4. Different conditions still pile up (*Shaken* + *Exposed* is a real,
+second *Shaken* doesn't make it −4. Different conditions still pile up (*Shaken* + *Exposed* is a
 dangerous swing), they just can't spiral past their stated values.
 
 **Your free defense roll counts as one of "your own rolls,"** so *Shaken* (−2) applies to it — vulnerability
@@ -474,7 +474,7 @@ for danger are three real angles and all count. Characters without a fresh appro
 **Defend**, or reposition.
 
 **Quick test:** an approach is *distinct* if it uses a **different Attribute**, targets a **different Trait
-or phase** of the Hazard, or changes the situation in a genuinely new way. Two PCs using the *same Attribute
+or phase** of the Hazard, or changes the situation in a new way. Two PCs using the *same Attribute
 on the same Trait* don't both progress — the second should **Help** the first instead.
 
 ### 9.4 Static vs. dynamic
