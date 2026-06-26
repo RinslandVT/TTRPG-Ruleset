@@ -84,12 +84,16 @@ But "scene" is never defined, and a **Rest** is "a safe break in the fiction" (�
 
 **Fix:** drop "or is actively guarding" from the Passive formula. Guarding = the **Defend** action = you roll, so you're never on Passive. Keep only "+2 if Trained in a fitting defense."
 
-### C2. [MED] When is the derived "Passive (physical/mental/awareness)" ever used in combat?
+### C2. [MED — ✅ APPLIED] When is the derived "Passive (physical/mental/awareness)" ever used in combat?
+> **Applied:** `Core §1.2` now adds a callout — you use a Passive only when unaware/helpless/not in a position to roll; in an active conflict you always roll your free defense, and the three sheet Passives are for those moments, not turn-by-turn combat defense.
+
 §3 has every PC derive three Passives, but §4.6 says you **always** get a free defense roll when targeted in combat. So in combat you never use a Passive — only opposed rolls. The derived Passives only matter for surprise/unaware/out-of-combat. New GMs will not know this; the sheet implies Passives are your combat defense.
 
 **Fix:** add one line: *"Use your Passive only when you are unaware, helpless, or not in a position to roll; in an active conflict you always roll your free defense instead."*
 
-### C3. [MED] Trained-skill → "fitting defense" mapping is undefined, and collides with the surprise premise
+### C3. [MED — ✅ APPLIED] Trained-skill → "fitting defense" mapping is undefined, and collides with the surprise premise
+> **Applied:** `Core §1.2` now maps fitting defense per Passive type (physical→Fight/Athletics, mental→Resolve/Composure, awareness→Notice/Survival) and rules that an unaware/surprised target does **not** add the +2 — it covers only a deliberate, prepared defense.
+
 Passive gets +2 "if Trained in a fitting defense." Skills are things like Fight, Stealth, Lore (§3.4). Which skill is a "fitting defense" for physical Passive — Fight? Stealth? It's never mapped. Worse, a *surprised* target (the main reason to use Passive) arguably shouldn't get a competence bonus at all.
 
 **Fix:** state the mapping (e.g. physical→Fight or Athletics, mental→a Resolve/Composure skill, awareness→Survival/Notice), and rule that an *unaware* target does **not** add the Trained +2 (it only applies to inanimate/static defenses or deliberately fortified positions).
@@ -206,7 +210,9 @@ Marksman gets **Steady Aim** (+2, the only easy self-buff to hit), **Suppress** 
 
 **Fix:** constrain the target ("another enemy within range/line of the original attack," and resolve as if the attacker rolled against the new target).
 
-### H4. [LOW] "Second Wind"/"Mend"/"Rally" don't state the max-Track cap
+### H4. [LOW — ✅ APPLIED] "Second Wind"/"Mend"/"Rally" don't state the max-Track cap
+> **Applied:** `Core §4.8` now states once, governing all three heals: no heal can lift a Track above its starting maximum — restore up to full, never past it. (The A3 playtest variant tightens this further; this is the baseline.)
+
 Heals "restore 2 Body/Composure" with no "up to starting maximum." Strictly should not exceed 5. State it (and see A3 for the balance angle).
 
 ---
@@ -263,7 +269,9 @@ In combat, a *missed attack* costs the attacker nothing (the defender doesn't co
 
 **Fix:** state it. Common resolution: "Against a PC, reaching Composure 0 means they must either concede **or** accept a Condition/cost to hold out — the *player* chooses how yielding looks; the table never dictates a PC's belief." Or restrict full social combat to NPCs.
 
-### K2. [MED] The line between "roll social conflict" and "just talk" is fuzzy
+### K2. [MED — ✅ APPLIED] The line between "roll social conflict" and "just talk" is fuzzy
+> **Applied:** `Core §4.2` now defines the trigger — roll a Composure contest only when a participant actively resists *and* there's a real stake in shifting their position; otherwise talk it out.
+
 §4.2 says conversational scenes "skip dice." §4.7 has a Composure track that empties via social hits. When does a conversation become a Composure-draining contest vs. freeform talk? Undefined → either everything becomes social combat or nothing does.
 
 **Fix:** define the trigger (e.g. "roll only when a participant actively resists and there's a real stake in changing their position; otherwise talk it out").
